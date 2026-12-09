@@ -436,7 +436,7 @@ export const copy = {
           title: "Refonte du site internet de l’IFFP",
           summary: "Site vitrine du CFA, entièrement mis à jour",
           description:
-            "Refonte du site du CFA : catalogue des 27 formations, fiches générées automatiquement et mises à jour simplifiées. Hébergement, configuration et supervision du serveur.",
+            "Refonte du site du CFA : catalogue des 27 formations, fiches générées automatiquement et mises à jour simplifiées.",
           role: "Développement web et administration serveur",
           result: "Site à jour, rapide et maintenu en interne.",
           stack: ["Node.js", "HTML", "CSS", "No-code", "Nginx", "Apache", "Plesk", "Grafana"],
@@ -938,7 +938,7 @@ export const copy = {
           title: "IFFP website redesign",
           summary: "Training centre website, fully updated",
           description:
-            "Redesign of the training centre website: catalogue of 27 programmes, automatically generated course sheets and simpler updates. Hosting, configuration and monitoring of the server.",
+            "Redesign of the training centre website: catalogue of 27 programmes, automatically generated course sheets and simpler updates.",
           role: "Web development and server administration",
           result: "Up-to-date, fast website maintained in-house.",
           stack: ["Node.js", "HTML", "CSS", "No-code", "Nginx", "Apache", "Plesk", "Grafana"],
