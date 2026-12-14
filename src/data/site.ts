@@ -105,6 +105,13 @@ const projectImages = {
     "/projects/robotique/cover.jpg",
   ],
   alexConsulting: ["/projects/alex-consulting/01.jpg"],
+  filEmploi: [
+    "/projects/fil-emploi/01-offres.jpg",
+    "/projects/fil-emploi/02-tableau-de-bord.jpg",
+    "/projects/fil-emploi/03-suivi.jpg",
+    "/projects/fil-emploi/04-administration.jpg",
+    "/projects/fil-emploi/05-securite.jpg",
+  ],
 } as const;
 
 export const copy = {
@@ -235,6 +242,39 @@ export const copy = {
         { id: "autres", label: "Autres projets" },
       ],
       items: [
+        {
+          id: "fil-emploi",
+          category: "autres" as const,
+          status: "En production",
+          title: "Fil Emploi — veille d’offres et candidatures automatisées",
+          summary: "Collecte, tri et dossiers de candidature générés par IA, en multi-utilisateur",
+          description:
+            "Chercher une alternance prenait des heures : les mêmes sites ouverts chaque jour, des offres déjà expirées, un CV et une lettre à refaire pour chaque annonce. J’ai conçu Fil Emploi, une plateforme qui collecte les offres toutes les 10 minutes (France Travail, LinkedIn, Indeed, Welcome to the Jungle, Adzuna et une vingtaine de sites carrières d’employeurs), les dédoublonne, les note selon le profil et vérifie qu’elles sont toujours en ligne. Pour une offre retenue, l’IA (Claude) rédige un CV et une lettre adaptés au format Word et PDF, puis le suivi des candidatures et des relances se fait dans un tableau de bord web. L’outil est ouvert à d’autres candidats, chacun dans son propre espace.",
+          role: "Conception, développement et exploitation (projet personnel)",
+          result:
+            "Plateforme en service tous les jours sur un serveur Linux : collecte continue, dossiers prêts en quelques minutes et des comptes membres, chacun limité à ses propres données. Administration avec rôles, invitations à usage unique, limitation des tentatives de connexion, journal d’audit et suivi des coûts d’IA.",
+          stack: [
+            "Node.js",
+            "React",
+            "TypeScript",
+            "SQLite",
+            "API Claude",
+            "Automatisation",
+            "Linux / systemd",
+            "Tailscale",
+            "Bot Telegram",
+            "Tests automatisés",
+          ],
+          steps: [
+            "Collecter les offres des job boards et des sites carrières (API, Apify, connecteurs ATS)",
+            "Dédoublonner, noter et contrôler la disponibilité de chaque offre",
+            "Générer le CV et la lettre avec l’IA, avec relecture et retouches à la demande",
+            "Suivre candidatures, entretiens et relances dans le tableau de bord",
+            "Ouvrir la plateforme à plusieurs membres (rôles, invitations, audit, RGPD)",
+            "Superviser en production : alertes, sauvegardes et tests automatisés",
+          ],
+          images: projectImages.filEmploi,
+        },
         {
           id: "archi-reseau",
           category: "sysnet" as const,
@@ -737,6 +777,39 @@ export const copy = {
         { id: "autres", label: "Other projects" },
       ],
       items: [
+        {
+          id: "fil-emploi",
+          category: "autres" as const,
+          status: "In production",
+          title: "Fil Emploi — job offer monitoring and automated applications",
+          summary: "AI-assisted collection, ranking and application packs, multi-user",
+          description:
+            "Looking for a work-study position took hours: the same sites checked every day, offers already closed, and a CV and cover letter to rewrite for each one. I built Fil Emploi, a platform that collects offers every 10 minutes (France Travail, LinkedIn, Indeed, Welcome to the Jungle, Adzuna and about twenty employer career sites), removes duplicates, scores them against the profile and checks they are still online. For a selected offer, AI (Claude) writes a tailored CV and cover letter in Word and PDF, and applications and follow-ups are tracked in a web dashboard. The tool is open to other candidates, each in their own space.",
+          role: "Design, development and operations (personal project)",
+          result:
+            "Platform running every day on a Linux server: continuous collection, application packs ready in minutes and member accounts, each limited to its own data. Administration with roles, single-use invitations, login rate limiting, audit log and AI cost tracking.",
+          stack: [
+            "Node.js",
+            "React",
+            "TypeScript",
+            "SQLite",
+            "Claude API",
+            "Automation",
+            "Linux / systemd",
+            "Tailscale",
+            "Telegram bot",
+            "Automated tests",
+          ],
+          steps: [
+            "Collect offers from job boards and career sites (APIs, Apify, ATS connectors)",
+            "Deduplicate, score and check each offer is still available",
+            "Generate the CV and cover letter with AI, with review and edits on request",
+            "Track applications, interviews and follow-ups in the dashboard",
+            "Open the platform to several members (roles, invitations, audit, GDPR)",
+            "Run it in production: alerts, backups and automated tests",
+          ],
+          images: projectImages.filEmploi,
+        },
         {
           id: "archi-reseau",
           category: "sysnet" as const,
