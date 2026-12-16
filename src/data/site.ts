@@ -65,7 +65,7 @@ const projectImages = {
   ssoCloud: [
     "/projects/sso-cloud/01-console.png",
     "/projects/sso-cloud/02-sso.png",
-    "/projects/sso-cloud/03-auth-google.png",
+    "/projects/sso-cloud/03-portail-connexion-google.png",
   ],
   pam: [
     "/projects/pam/01-portail.png",
