@@ -418,7 +418,7 @@ export const copy = {
         },
         {
           id: "outils-internes",
-          category: "autres" as const,
+          category: "support" as const,
           status: "Terminé",
           title: "Application de gestion d’inventaire et des emprunts IT",
           summary: "Prêt de matériel dématérialisé sur Google Workspace",
@@ -431,7 +431,7 @@ export const copy = {
         },
         {
           id: "site-iffp",
-          category: "autres" as const,
+          category: "cyber" as const,
           status: "Terminé",
           title: "Conception et déploiement du nouveau site vitrine de l’IFFP",
           summary: "De la maquette à la mise en production sécurisée",
@@ -928,7 +928,7 @@ export const copy = {
         },
         {
           id: "outils-internes",
-          category: "autres" as const,
+          category: "support" as const,
           status: "Completed",
           title: "IT inventory and equipment loan application",
           summary: "Paperless equipment loans on Google Workspace",
@@ -941,7 +941,7 @@ export const copy = {
         },
         {
           id: "site-iffp",
-          category: "autres" as const,
+          category: "cyber" as const,
           status: "Completed",
           title: "Design and deployment of the new IFFP website",
           summary: "From mock-up to secure production release",
