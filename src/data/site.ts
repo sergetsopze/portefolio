@@ -436,16 +436,16 @@ export const copy = {
           title: "Conception et déploiement du nouveau site vitrine de l’IFFP",
           summary: "De la maquette à la mise en production sécurisée",
           description:
-            "Nouveau site vitrine du CFA. J’ai proposé une maquette, puis l’ai fait relire et valider : design, éléments à faire figurer ou non sur le site, et présentation aux utilisateurs (équipe IT, collaborateurs internes) pour recueillir leurs retours et relever les pistes de correction et d’amélioration. J’ai ensuite développé le site, ajouté le catalogue des 27 formations avec leurs fiches, et renforcé la sécurité : en-têtes HTTP de protection, protection des URL contre les injections SQL, vérification des ports et des informations exposées (version du serveur, framework). La mise en production n’a eu lieu qu’une fois les tests de sécurité et de disponibilité validés.",
+            "Nouveau site vitrine du CFA. J’ai proposé une maquette, puis l’ai fait relire et valider : design, éléments à faire figurer ou non sur le site, et présentation aux utilisateurs (équipe IT, collaborateurs internes) pour recueillir leurs retours et relever les pistes de correction et d’amélioration. J’ai ensuite développé le site, ajouté le catalogue des 27 formations avec leurs fiches, et renforcé la sécurité : en-têtes HTTP de protection (CSP, HSTS, X-Frame-Options, nosniff, Referrer-Policy, Permissions-Policy), redirection permanente vers HTTPS, pare-feu applicatif bloquant les tentatives d’injection SQL dans les URL, vérification des ports et des informations exposées (version du serveur, framework). La mise en production n’a eu lieu qu’une fois les tests de sécurité et de disponibilité validés.",
           role: "Conduite de projet web, développement et administration serveur",
           result:
-            "Site en ligne en HTTPS, testé avant et après la mise en production, supervisé et maintenu en condition opérationnelle en interne.",
+            "Site en ligne en HTTPS, noté A+ sur securityheaders.com, testé avant et après la mise en production, supervisé et maintenu en condition opérationnelle en interne.",
           stack: ["Node.js", "HTML", "CSS", "No-code", "Plesk", "SSL / HTTPS", "En-têtes de sécurité HTTP", "Nginx", "Apache", "Grafana"],
           steps: [
             "Proposer une maquette et la faire valider (design, contenus)",
             "Présenter aux utilisateurs (IT, collaborateurs internes) et intégrer leurs retours",
             "Développer le site et ajouter les formations et leurs fiches",
-            "Sécuriser : en-têtes HTTP, protection contre les injections SQL, ports et versions exposés",
+            "Sécuriser : en-têtes HTTP, pare-feu applicatif contre les injections SQL, ports et versions exposés",
             "Tester avant et après la mise en production (fonctionnel et sécurité)",
             "Déployer via Plesk avec certificat SSL (HTTPS)",
             "Superviser avec Grafana couplé à Plesk et maintenir en condition opérationnelle",
@@ -948,16 +948,16 @@ export const copy = {
           title: "Design and deployment of the new IFFP website",
           summary: "From mock-up to secure production release",
           description:
-            "New showcase website for the training centre. I proposed a mock-up, then had it reviewed and approved: design, which content should or should not appear, and a presentation to users (IT team, internal staff) to gather their feedback and identify fixes and improvements. I then built the site, added the catalogue of 27 programmes with their course sheets, and hardened security: HTTP security headers, protection of URLs against SQL injection, and checks for exposed ports and information (server version, framework). The site went live only once security and availability tests had passed.",
+            "New showcase website for the training centre. I proposed a mock-up, then had it reviewed and approved: design, which content should or should not appear, and a presentation to users (IT team, internal staff) to gather their feedback and identify fixes and improvements. I then built the site, added the catalogue of 27 programmes with their course sheets, and hardened security: HTTP security headers (CSP, HSTS, X-Frame-Options, nosniff, Referrer-Policy, Permissions-Policy), permanent redirect to HTTPS, a web application firewall blocking SQL injection attempts in URLs, and checks for exposed ports and information (server version, framework). The site went live only once security and availability tests had passed.",
           role: "Web project lead, development and server administration",
           result:
-            "Website live over HTTPS, tested before and after release, monitored and kept operational in-house.",
+            "Website live over HTTPS, rated A+ on securityheaders.com, tested before and after release, monitored and kept operational in-house.",
           stack: ["Node.js", "HTML", "CSS", "No-code", "Plesk", "SSL / HTTPS", "HTTP security headers", "Nginx", "Apache", "Grafana"],
           steps: [
             "Propose a mock-up and get it approved (design, content)",
             "Present it to users (IT, internal staff) and apply their feedback",
             "Build the site and add the programmes and their course sheets",
-            "Harden security: HTTP headers, SQL injection protection, exposed ports and versions",
+            "Harden security: HTTP headers, web application firewall against SQL injection, exposed ports and versions",
             "Test before and after release (functional and security)",
             "Deploy via Plesk with an SSL certificate (HTTPS)",
             "Monitor with Grafana coupled with Plesk and keep it operational",
