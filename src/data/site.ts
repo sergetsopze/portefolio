@@ -436,13 +436,13 @@ export const copy = {
           title: "Conception et déploiement du nouveau site vitrine de l’IFFP",
           summary: "De la maquette à la mise en production sécurisée",
           description:
-            "Maquette validée avec la direction et testée auprès des utilisateurs, puis développement du site et des fiches des 27 formations. Sécurité vérifiée avant et après la mise en production : en-têtes HTTP, HTTPS forcé, pare-feu applicatif, ports et versions exposés.",
+            "J’ai conçu une maquette, revue et validée avec la direction puis enrichie des retours des utilisateurs, avant de développer le site et les fiches de ses 27 formations. Le site n’a été mis en production qu’après des tests de sécurité concluants, menés avant et après le déploiement : en-têtes HTTP, HTTPS forcé, pare-feu applicatif et contrôle des ports et versions exposés.",
           role: "Conduite de projet web, développement et administration serveur",
           result:
-            "Site en ligne, noté A+ sur securityheaders.com, tentatives d’injection SQL bloquées par le pare-feu, supervisé avec Grafana.",
+            "Le site est en ligne et noté A+ sur securityheaders.com. Le pare-feu bloque les tentatives d’injection SQL, et la supervision Grafana assure son suivi au quotidien.",
           stack: ["Node.js", "HTML", "CSS", "No-code", "Plesk", "SSL / HTTPS", "En-têtes de sécurité HTTP", "Nginx", "Apache", "Grafana"],
           steps: [
-            "Recueillir les besoins et valider la maquette",
+            "Recueillir les besoins et faire revoir la maquette",
             "Intégrer les retours des utilisateurs (IT, équipes internes)",
             "Développer le site et les fiches formations",
             "Sécuriser et tester avant et après la mise en production",
@@ -946,13 +946,13 @@ export const copy = {
           title: "Design and deployment of the new IFFP website",
           summary: "From mock-up to secure production release",
           description:
-            "Mock-up approved by management and tested with users, then development of the site and the course sheets for 27 programmes. Security checked before and after release: HTTP headers, enforced HTTPS, web application firewall, exposed ports and versions.",
+            "I designed a mock-up, reviewed and approved with management and refined with user feedback, before building the site and the course sheets for its 27 programmes. The site went live only after successful security tests, run before and after deployment: HTTP headers, enforced HTTPS, a web application firewall and checks on exposed ports and versions.",
           role: "Web project lead, development and server administration",
           result:
-            "Website live, rated A+ on securityheaders.com, SQL injection attempts blocked by the firewall, monitored with Grafana.",
+            "The site is live and rated A+ on securityheaders.com. The firewall blocks SQL injection attempts, and Grafana monitoring keeps track of it day to day.",
           stack: ["Node.js", "HTML", "CSS", "No-code", "Plesk", "SSL / HTTPS", "HTTP security headers", "Nginx", "Apache", "Grafana"],
           steps: [
-            "Gather needs and get the mock-up approved",
+            "Gather needs and have the mock-up reviewed",
             "Apply user feedback (IT, internal teams)",
             "Build the site and the course sheets",
             "Secure and test before and after release",
